@@ -31,6 +31,27 @@ Hermes Agent
 
 插件保存原始遥测队列，平台 PostgreSQL 保存用于查询和展示的事实数据。公网分享只发送匿名化的状态、动作、座位和更新时间，不发送原始 Session ID、提示词、工具参数、文件路径、日志、Token 或费用数据。
 
+# 效果展示
+
+**首页**
+<img width="2523" height="1394" alt="Screenshot 2026-08-06 161029" src="https://github.com/user-attachments/assets/e0bd1a6e-8b98-4ae1-871a-2b788f0b2f66" />
+
+**办公位编辑**
+<img width="2523" height="1383" alt="Screenshot 2026-08-06 161044" src="https://github.com/user-attachments/assets/3ecc94a4-cd53-41fb-be4f-0b6bd5e85bc9" />
+
+**展示全部Session**
+<img width="2520" height="1382" alt="Screenshot 2026-08-06 161101" src="https://github.com/user-attachments/assets/d6f8819f-9abd-4415-afc7-091302eeda2c" />
+
+# 更多功能
+
+1.可以通过发布到服务器将自己的办公楼层实时分享给别人观看
+2.可以自定义自己喜欢的办公楼层样式,可自定义内容包括但不仅限于AI员工/楼层背景/工位样式/工具库/自定义寻路设置等
+
+# 后续思路提供[仅供参考]
+
+1.制作插件或样式市场，通过分享自己的样式到服务器上，让每个人用上自己的样式包或者使用别人样式包
+2.自定义每个AI员工的Hook事件触发
+
 ## 环境要求
 
 - Windows 10/11 和 PowerShell（仓库内启动脚本为 Windows 版本）
