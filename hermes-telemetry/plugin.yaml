@@ -1,0 +1,16 @@
+name: hermes-telemetry
+version: "0.2.0"
+description: Reliable Hermes telemetry and built-in state.db usage capture for sessions, runs, tools, approvals, tokens, and costs.
+author: Rong Agent Platform
+provides_hooks:
+  - on_session_start
+  - pre_llm_call
+  - pre_tool_call
+  - post_tool_call
+  - post_llm_call
+  - on_session_end
+  - on_session_finalize
+  - on_session_reset
+  - subagent_stop
+  - pre_approval_request
+  - post_approval_response

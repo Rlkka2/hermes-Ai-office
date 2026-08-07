@@ -1,0 +1,18 @@
+{
+  "name": "hermes-workspace-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "npm run build -w @hermes/contracts && npm run build -w @hermes/api && npm run build -w @hermes/web",
+    "dev:api": "npm run dev -w @hermes/api",
+    "dev:web": "npm run dev -w @hermes/web",
+    "dev:share-server": "npm run dev -w @hermes/share-server",
+    "dev:share-web": "npm run dev -w @hermes/share-web",
+    "db:migrate": "npm run db:migrate -w @hermes/api",
+    "db:seed": "npm run db:seed -w @hermes/api",
+    "typecheck": "npm run build -w @hermes/contracts && npm run typecheck -w @hermes/api && npm run typecheck -w @hermes/web && npm run typecheck -w @hermes/share-server && npm run typecheck -w @hermes/share-web",
+    "build:share": "npm run build -w @hermes/contracts && npm run build -w @hermes/share-server && npm run build -w @hermes/share-web"
+  },
+  "engines": { "node": ">=22" }
+}
